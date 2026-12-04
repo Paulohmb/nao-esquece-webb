@@ -1,7 +1,7 @@
-
 import './App.css'
 import LembreteCard from './components/LembreteCard.jsx'
 import { lembretes } from './data/lembretes.js'
+import TesteEvento from './components/TesteEvento.jsx'
 
 export default function App() {
   return (
@@ -13,8 +13,9 @@ export default function App() {
 
       <p className="mb-4">Meus lembretes</p>
 
-      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <TesteEvento />
 
+      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {lembretes.map((l) => (
           <LembreteCard
             key={l.id}
@@ -23,12 +24,8 @@ export default function App() {
             status={l.status}
           />
         ))}
-
-        <span className="badge badge-primary">
-          daisyUI ativo
-        </span>
-
       </section>
+      <TesteEvento/>
     </main>
   )
 }
